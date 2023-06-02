@@ -30,9 +30,11 @@ This is what our first design looked like. We didn't really know what our design
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/dog%20bowl.png?raw=true" width="400">
 
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/project%20planning%20drawing%20%20(2).jpg?raw=true" width="400">
+
 This is our final drawing 
 
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/breadboard.jpg?raw=true" width="400">
+
 This is how everything will be on a breadboard.
 
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/printed.jpg?raw=true" width="400">
@@ -40,9 +42,13 @@ This is how everything will be on a breadboard.
 Today we got our Pokemon ball printed. We put the board inside the Pokemon ball to see if it fits. Only 2 holes places are in the right place I am not sure why the other holes are not in the right place, but it still works and the board is where it suppose to be, overall all it was good
 
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/crack%20open.jpg?raw=true" width="400">
+
 This is right after we did the actual first launch, you can that it hit the ground pretty hard, and a lot of damage was done to it
+
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/as%20soon%20as%20the%20pico%20out.jpg?raw=true" width="400">
+
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/as%20soon%20as%20we%20open.jpg?raw=true" width="400"> 
+
 This is when we first opened the ball, when we opened it the pico got stuck on the top you can see the spot of the pico. You can also see that the GPS and power boost came out of the headers and the buzzer is broken
 <img src="https://github.com/hgeorge82/UFO-Drone/blob/main/Pictures/together.jpg?raw=true" width="400">
 This is from our first launch, as you see the buzzer is fully broken, and everything is misplaced (got out of the headers)
